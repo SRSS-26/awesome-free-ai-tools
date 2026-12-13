@@ -61,6 +61,7 @@ For building your own apps. Free tiers change often, so check the linked page be
 ## Automation
 - 🆓 [n8n](https://github.com/n8n-io/n8n) - Workflow automation with AI steps; self-host it for free.
 - 🆓 [Postiz](https://github.com/gitroomhq/postiz-app) - Open-source social media scheduler with AI features.
+- 🆓 [Orkas](https://github.com/Orkas-AI/Orkas) - An open-source desktop workspace that coordinates AI agents across project tasks and can use a compatible local model endpoint.
 
 ## Contributing
 Suggestions are welcome. Open an issue or pull request with:
