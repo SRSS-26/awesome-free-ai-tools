@@ -44,6 +44,7 @@ For building your own apps. Free tiers change often, so check the linked page be
 - 🆓 [GitHub MCP server](https://github.com/github/github-mcp-server) - Lets AI assistants read issues and pull requests and work with repos.
 - 🆓 [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Lets an AI drive a real web browser.
 - 🆓 [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - A big directory of community MCP servers.
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 
 ## AI coding assistants
 - 🆓 [Claude Code](https://github.com/anthropics/claude-code) - Anthropic's agentic coding tool for the terminal (needs a Claude plan or API key).
