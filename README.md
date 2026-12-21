@@ -22,6 +22,7 @@ Private, no account, no monthly bill. You need a reasonably modern PC.
 - 🆓 [llama.cpp](https://github.com/ggml-org/llama.cpp) - The fast engine behind many local AI apps; runs models on ordinary CPUs.
 - 🆓 [Jan](https://github.com/janhq/jan) - A ChatGPT-style desktop app that runs fully offline.
 - 🆓 [Open WebUI](https://github.com/open-webui/open-webui) - A polished chat interface for Ollama and other model servers.
+- 🆓 [AI Panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway / token relay in Go and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 
 ## Free AI APIs
 For building your own apps. Free tiers change often, so check the linked page before you rely on one.
