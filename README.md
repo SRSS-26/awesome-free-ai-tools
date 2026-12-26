@@ -30,6 +30,8 @@ For building your own apps. Free tiers change often, so check the linked page be
 - 🟡 [Groq](https://console.groq.com/docs/rate-limits) - Very fast inference with a free plan (see its rate-limits page). Bangladesh availability not confirmed on an official page.
 - 🟡 [OpenRouter free models](https://openrouter.ai/docs/api-reference/limits) - One API for many models; `:free` models allow 50 requests a day, or 1,000 a day after buying at least 10 credits. Bangladesh availability not confirmed on an official page.
 
+- 🟡 [Seb AI](https://sebaioffical.lovable.app) — free AI chat, models S1 Mini/S1/S1 Pro/S2/Coder/S3 free, S4/S4.1 premium, API available, tools+reasoning supported, trained by Seb AI Inc.
+
 > Not listed: **GitHub Models** was retired on 30 July 2026, according to GitHub's own docs.
 
 ## Claude skills and agents
